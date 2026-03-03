@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  --red: #E63329;
+  --yellow: #F5C842;
+  --blue: #1B4FD8;
+  --black: #111111;
+  --white: #FFFFFF;
+  --grey: #888888;
+  --light-grey: #E8E8E8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--white);
+  color: var(--black);
+  font-family: 'Arial', 'Helvetica Neue', Helvetica, sans-serif;
+  min-height: 100vh;
+}
